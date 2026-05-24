@@ -1,0 +1,3 @@
+# Example 23andMe-like placeholder file
+# rsid	chromosome	position	genotype
+rsPLACEHOLDER	1	752566	GG
