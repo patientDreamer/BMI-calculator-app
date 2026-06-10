@@ -96,7 +96,7 @@ python3.12 -m streamlit run app.py
 Open:
 
 ```text
-http://localhost:8501
+https://jjlzjbmi.streamlit.app
 ```
 
 ## Build the 1000 Genomes BMI reference distribution
